@@ -1,0 +1,79 @@
+.header__top {
+    display: flex;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    margin-top: 25px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 75px;
+}
+
+.header__logo img {
+    width: 80px;
+}
+
+.header__nav {
+    display: flex;
+    gap: 36px;
+    margin-right: 162px;
+}
+
+.header__nav a {
+    font-size: 17px;
+    color: #333;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* header search */
+
+.header__search {
+    position: relative;
+    padding-left: 10px;
+    border-radius: 40px;
+    align-items: center;
+    display: flex;
+    background: none;
+    border: 1px solid #e0e0e0;
+    box-shadow: 1px 1px 6px 0px rgba(0, 0, 0, 0.25) inset;
+    margin-right: 59px;
+}
+
+.header__search input {
+    background-color: transparent;
+    /* padding: 15px 7px 15px 22px; */
+    width: 282px;
+    height: 50px;
+    padding-left: 22px;
+}
+
+.header__search input::placeholder {
+    color: #BDBDBD;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+}
+
+
+
+.header__search span {
+    position: absolute;
+    cursor: pointer;
+    right: 20px;
+}
+
+/* styles.header__order_call */
+
+
+/* infoo */
+
+
+/* .styles.header__info h2 p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333333;
+} */
